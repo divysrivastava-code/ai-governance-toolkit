@@ -1,0 +1,15 @@
+{
+  "system": "Synthetic customer support assistant",
+  "owner": "Example owner",
+  "scenario": "Incorrect responses could mislead users",
+  "likelihood": 3,
+  "impact": 4,
+  "estimated_effectiveness": 50,
+  "rationale": "Illustrative assumption only",
+  "scores": {
+    "inherent": 12,
+    "residual": 6,
+    "inherent_band": "High",
+    "residual_band": "Medium"
+  }
+}
